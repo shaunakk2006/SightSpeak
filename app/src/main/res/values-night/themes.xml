@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- dark mode theme -->
+    <style name="Base.Theme.SightSpeak"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- primary colours -->
+        <item name="colorPrimary">@color/primary_button</item>
+        <item name="colorOnPrimary">@color/primary_button_text</item>
+
+        <!-- screen and system bar colours -->
+        <item name="android:windowBackground">@color/screen_background</item>
+        <item name="android:statusBarColor">@color/screen_background</item>
+        <item name="android:navigationBarColor">@color/screen_background</item>
+
+        <!-- light status bar icons on a dark background -->
+        <item name="android:windowLightStatusBar">false</item>
+
+    </style>
+
+</resources>

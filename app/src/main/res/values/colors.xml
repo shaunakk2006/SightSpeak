@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+        <!-- SightSpeak default Light Mode colours -->
+        <!-- Main screen background -->
+        <color name="screen_background">#FFFFFF</color>
+        <!-- Main text colour -->
+        <color name="screen_text">#17212B</color>
+        <!-- Background for recognised text -->
+        <color name="panel_background">#EEF3FA</color>
+        <!-- Primary buttons: Open Camera, Take Photo, Read Aloud -->
+        <color name="primary_button">#155EEF</color>
+        <!-- White text on primary buttons -->
+        <color name="primary_button_text">#FFFFFF</color>
+        <!-- Secondary buttons: Back, Settings -->
+        <color name="secondary_button">#DCE8FF</color>
+        <!-- Dark text on secondary buttons -->
+        <color name="secondary_button_text">#17212B</color>
+
+</resources>

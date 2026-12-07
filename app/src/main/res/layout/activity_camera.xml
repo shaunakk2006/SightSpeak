@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Camera screen for SightSpeak -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/screen_background">
+
+    <!-- Camera screen title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SightSpeak Camera"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/screen_text"
+        android:gravity="center"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Live CameraX camera preview -->
+    <androidx.camera.view.PreviewView
+        android:id="@+id/previewView"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:background="@color/panel_background"
+        android:contentDescription="Live camera preview" />
+
+    <!-- Captures a photograph -->
+    <Button
+        android:id="@+id/takePhotoButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="60dp"
+        android:layout_marginTop="24dp"
+        android:text="Take Photo"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        android:textColor="@color/primary_button_text"
+        android:backgroundTint="@color/primary_button"
+        android:drawableStart="@drawable/camera_icon"
+        android:drawableTint="@color/primary_button_text"
+        android:drawablePadding="8dp"
+        android:gravity="center"
+        android:padding="12dp" />
+
+    <!-- Returns to the home screen -->
+    <Button
+        android:id="@+id/backButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="72dp"
+        android:layout_marginTop="30dp"
+        android:text="Back"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        android:textColor="@color/secondary_button_text"
+        android:backgroundTint="@color/secondary_button" />
+
+</LinearLayout>

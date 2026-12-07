@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/screen_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- settings screen title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Accessibility Settings"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/screen_text"
+            android:gravity="center"
+            android:layout_marginBottom="32dp" />
+
+        <!-- colour theme heading -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Colour Theme"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/screen_text"
+            android:layout_marginBottom="12dp" />
+
+        <!-- light and dark mode options -->
+        <RadioGroup
+            android:id="@+id/themeRadioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- default Light Mode -->
+            <RadioButton
+                android:id="@+id/lightModeRadio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="Light Mode"
+                android:textSize="20sp"
+                android:textColor="@color/screen_text"
+                android:buttonTint="@color/screen_text" />
+
+            <!-- High Contrast Dark Mode -->
+            <RadioButton
+                android:id="@+id/darkModeRadio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="Dark Mode"
+                android:textSize="20sp"
+                android:textColor="@color/screen_text"
+                android:buttonTint="@color/screen_text" />
+
+        </RadioGroup>
+
+        <!-- font size heading -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Font Size"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/screen_text"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- available font sizes -->
+        <RadioGroup
+            android:id="@+id/fontRadioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- default font size -->
+            <RadioButton
+                android:id="@+id/mediumFontRadio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="Medium"
+                android:textSize="20sp"
+                android:textColor="@color/screen_text"
+                android:buttonTint="@color/screen_text" />
+
+            <!-- larger font size -->
+            <RadioButton
+                android:id="@+id/largeFontRadio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="Large"
+                android:textSize="20sp"
+                android:textColor="@color/screen_text"
+                android:buttonTint="@color/screen_text" />
+
+            <!-- largest available font size -->
+            <RadioButton
+                android:id="@+id/extraLargeFontRadio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="Extra Large"
+                android:textSize="20sp"
+                android:textColor="@color/screen_text"
+                android:buttonTint="@color/screen_text" />
+
+        </RadioGroup>
+
+        <!-- returns to the previous screen -->
+        <Button
+            android:id="@+id/backFromSettingsButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="60dp"
+            android:layout_marginTop="32dp"
+            android:text="Back"
+            android:textSize="20sp"
+            android:textAllCaps="false"
+            android:textColor="@color/secondary_button_text"
+            android:backgroundTint="@color/secondary_button" />
+
+    </LinearLayout>
+</ScrollView>

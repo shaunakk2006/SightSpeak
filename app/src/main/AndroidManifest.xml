@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!--allows the app to access the camera-->
+    <uses-permission
+        android:name="android.permission.CAMERA" />
+
+    <!--says that the app requires camera access-->
+    <uses-feature
+        android:name="android.hardware.camera.any"
+        android:required="true" />
+
+    <!--allows the app to search for text to speech apps already on the device-->
+    <queries>
+        <intent>
+            <action
+                android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
+
+    <!-- Main application configuration -->
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="SightSpeak"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SightSpeak"
+        tools:targetApi="31">
+
+        <!--displays the live camera view and allows user to take pictures-->
+        <activity
+            android:name=".CameraActivity"
+            android:exported="false" />
+
+        <!--displays recognised text to the user-->
+        <activity
+            android:name=".ResultsActivity"
+            android:exported="false" />
+
+        <!--allows user to change font size and coloir preferences-->
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false" />
+
+        <!-- MainActivity is the home screen, exported=true is to launch the app-->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+
+            <!-- makes MainActivity the launcher screen -->
+            <intent-filter>
+
+                <action
+                    android:name="android.intent.action.MAIN" />
+
+                <!-- displays SightSpeak in the app launcher -->
+                <category
+                    android:name="android.intent.category.LAUNCHER" />
+
+            </intent-filter>
+
+        </activity>
+
+    </application>
+
+</manifest>

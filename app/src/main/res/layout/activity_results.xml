@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/screen_background">
+
+    <!-- results screen title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SightSpeak Results"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/screen_text"
+        android:gravity="center"
+        android:layout_marginBottom="24dp" />
+
+    <!-- recognised text heading -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Recognised Text"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/screen_text"
+        android:gravity="center"
+        android:layout_marginBottom="12dp" />
+
+    <!-- scrollable recognised text panel -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:background="@color/panel_background"
+        android:padding="16dp"
+        android:fillViewport="true">
+
+        <!-- text extracted using OCR -->
+        <TextView
+            android:id="@+id/recognisedText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your recognised text will appear here."
+            android:textSize="20sp"
+            android:textColor="@color/screen_text"
+            android:lineSpacingExtra="6dp" />
+
+    </ScrollView>
+
+    <!-- reads the recognised text aloud -->
+    <Button
+        android:id="@+id/readAloudButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="60dp"
+        android:layout_marginTop="24dp"
+        android:text="Read Aloud"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        android:textColor="@color/primary_button_text"
+        android:backgroundTint="@color/primary_button" />
+
+    <!-- returns to the camera screen -->
+    <Button
+        android:id="@+id/backToCameraButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="60dp"
+        android:layout_marginTop="20dp"
+        android:text="Back to Camera"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        android:textColor="@color/secondary_button_text"
+        android:backgroundTint="@color/secondary_button" />
+
+</LinearLayout>

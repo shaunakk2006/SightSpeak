@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+        <!-- SightSpeak High Contrast Dark Mode colours -->
+        <!-- Main background -->
+        <color name="screen_background">#101820</color>
+
+        <!-- White text -->
+        <color name="screen_text">#FFFFFF</color>
+
+        <!-- Background for recognised text -->
+        <color name="panel_background">#26333D</color>
+
+        <!-- Yellow primary buttons -->
+        <color name="primary_button">#FFD54F</color>
+
+        <!-- Dark text on yellow buttons -->
+        <color name="primary_button_text">#101820</color>
+        <!-- Mint secondary buttons -->
+        <color name="secondary_button">#55D6BE</color>
+        <!-- Dark text on mint buttons -->
+        <color name="secondary_button_text">#101820</color>
+
+</resources>

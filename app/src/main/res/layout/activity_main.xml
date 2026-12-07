@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/screen_background">
+
+    <!-- app title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SightSpeak"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="@color/screen_text"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <!-- short description -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Read text aloud using your camera"
+        android:textSize="20sp"
+        android:textColor="@color/screen_text"
+        android:gravity="center"
+        android:layout_marginBottom="40dp" />
+
+    <!-- opens the camera screen -->
+    <Button
+        android:id="@+id/openCameraButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="110dp"
+        android:text="Open Camera"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        android:textColor="@color/primary_button_text"
+        android:backgroundTint="@color/primary_button"
+        android:drawableTop="@drawable/camera_icon"
+        android:drawableTint="@color/primary_button_text"
+        android:drawablePadding="8dp"
+        android:gravity="center"
+        android:padding="12dp"
+        android:contentDescription="Open camera to capture text" />
+
+    <!-- opens accessibility settings -->
+    <Button
+        android:id="@+id/settingsButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="60dp"
+        android:layout_marginTop="24dp"
+        android:text="Accessibility Settings"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        android:textColor="@color/secondary_button_text"
+        android:backgroundTint="@color/secondary_button" />
+
+</LinearLayout>
